@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-static-website/orange-color-bg.png");
+    height: 110vh;
+    background-size: cover;
+}
+
+.carousel-section {
+    padding: 20px;
+}
+
+.carousel-size {
+    border-radius: 10px;
+}
+
+.text-card {
+    padding: 20px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.text-heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.button {
+    font-size: 13px;
+    color: #ff8348;
+    border-radius: 10px;
+    width: 100px;
+}
+
+.discriptions-card {
+    padding-top: 0px;
+    padding-bottom: 0px;
+    padding: 20px;
+    margin-top: 0px;
+}
+
+.discriptions-card-text {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 13px;
+}
+
+.similearMovies-heading {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 0px;
+}
+
+.similearMovies-card2 {
+    padding: 10px;
+    padding-top: 0px;
+}
+.image {
+    height: 140px;
+    width: 95px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
